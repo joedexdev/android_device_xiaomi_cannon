@@ -23,3 +23,6 @@ ro.mtk_perf_simple_start_win=1
 ro.netflix.bsp_rev=MTK6853-32100-1
 ro.netflix.channel=497730f0-ad4b-11e7-95a4-c7ad113ce187
 ro.netflix.signup=1
+
+# Memory management
+ro.lmk.swap_free_low_percentage=7
